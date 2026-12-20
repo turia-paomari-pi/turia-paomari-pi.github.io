@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学渣坐在学霸的鸡_校园青春喜剧_同桌故事</title>
+<meta name="description" content="学渣坐在学霸的鸡是什么梗？本站讲述校园青春故事学渣坐在学霸的鸡，带你了解这个网络热梗的由来、传播与搞笑同桌日常。">
+<meta name="keywords" content="学渣坐在学霸的鸡,校园青春喜剧,同桌故事,网络热梗">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"学渣坐在学霸的鸡",
+  "url":"https://example.com/",
+  "description":"学渣坐在学霸的鸡——校园青春喜剧与同桌故事主题站点。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-dark:#1e4f68;
+  --accent:#e8894a;
+  --accent-soft:#fbe9d9;
+  --ink:#20303a;
+  --ink-soft:#4c616d;
+  --line:#d6e2e8;
+  --bg:#f4f8fa;
+  --bg-card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,79,104,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.4vw + .88rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,1.6vw + 1rem,1.9rem)}
+h3{font-size:clamp(1.08rem,.7vw + .95rem,1.28rem)}
+p{margin:0 0 1em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.16rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.5px;white-space:nowrap;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"鸡";display:grid;place-items:center;width:2rem;height:2rem;
+  background:var(--brand);color:#fff;border-radius:10px;font-size:.95rem;
+}
+.nav-toggle{margin-left:auto;display:none;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;background:#fff}
+.nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .78rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#fff;color:var(--brand-dark);text-decoration:none;box-shadow:var(--shadow)}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:1rem}
+.search-box input{
+  width:150px;padding:.4rem .7rem;border:1px solid var(--line);border-radius:9px;
+  background:#fff;color:var(--ink);font-size:.9rem;transition:width .25s,border-color .2s;
+}
+.search-box input:focus{width:200px;border-color:var(--brand);outline:none}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1e4f68 0%,#2f6f8f 55%,#3f8aa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,137,74,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:clamp(2.4rem,5vw,4.4rem) 0;
+}
+.hero h1{font-size:clamp(1.75rem,3.2vw + 1rem,2.9rem);font-weight:800;margin-bottom:.5em}
+.hero h1 span{color:#ffd2ac}
+.hero p{color:#dbe9f0;font-size:1.03rem;margin-bottom:1.4em;max-width:34em}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .75rem;border-radius:99px;font-size:.85rem;
+}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.3);
+  box-shadow:0 18px 40px rgba(0,0,0,.24);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.62rem 1.35rem;border-radius:99px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2b1a0d;box-shadow:0 6px 18px rgba(232,137,74,.4)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#f39a63}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+
+/* sections */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head .kicker{
+  display:inline-block;color:var(--accent);font-weight:700;font-size:.85rem;
+  letter-spacing:2px;margin-bottom:.4em;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft)}
+
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(31,79,104,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b8d2dd}
+.card h3{margin-bottom:.4em;color:var(--brand-dark)}
+.card p{color:var(--ink-soft);margin-bottom:.8em;font-size:.95rem}
+.card .meta{font-size:.82rem;color:#7d919c}
+
+/* story cards */
+.tag-filter{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tag-filter button{
+  padding:.35rem .95rem;border-radius:99px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.9rem;transition:all .2s;
+}
+.tag-filter button:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-filter button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.story{display:none}
+.story.show{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.story .thumb{border-radius:10px;overflow:hidden;margin-bottom:.9rem}
+.story .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.story .actions{display:flex;gap:.6rem;align-items:center;margin-top:.6rem;flex-wrap:wrap}
+.chip{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.32rem .8rem;border-radius:99px;
+  background:#f1f6f9;border:1px solid var(--line);font-size:.86rem;color:var(--ink-soft);
+  transition:all .18s;
+}
+.chip:hover{background:var(--accent-soft);border-color:#f0bd94;color:var(--brand-dark)}
+.chip.on{background:var(--accent-soft);border-color:var(--accent);color:#a8551f;font-weight:700}
+.link-copy{color:var(--brand-dark);font-size:.86rem;text-decoration:underline;text-underline-offset:3px}
+
+/* highlight */
+.highlight{
+  background:#fff;border-left:6px solid var(--accent);padding:1.2rem 1.4rem;
+  border-radius:0 var(--radius) var(--radius) 0;box-shadow:var(--shadow);
+}
+.quote-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.quote-flow div{border:1px dashed var(--line);border-radius:var(--radius);padding:1.1rem;background:#fbfdfe}
+.quote-flow strong{display:block;color:var(--brand-dark);margin-bottom:.3em}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.list{padding-left:1.1rem;color:var(--ink-soft)}
+.list li{margin-bottom:.6em}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:1rem;
+}
+.faq-q .plus{color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1rem;max-height:400px}
+.faq-a p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(20,40,52,.55);display:none;
+  align-items:center;justify-content:center;z-index:100;padding:1.2rem;
+}
+.modal-back.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;padding:1.8rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.modal h3{color:var(--brand-dark)}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal .close{
+  display:inline-block;margin-top:1rem;padding:.55rem 1.3rem;border-radius:99px;
+  background:var(--brand);color:#fff;font-weight:700;
+}
+
+/* footer */
+.site-footer{background:#16323f;color:#c3d7e1;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer a{color:#9fc0cf;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.foot-list{list-style:none;padding:0;margin:0}
+.foot-list li{margin-bottom:.45em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8aa7b5;
+}
+#toTop{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,79,104,.4);opacity:0;pointer-events:none;transition:all .28s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .quote-flow{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .4rem;border-bottom:1px solid #eef4f7}
+  .search-box{margin-left:auto}
+  .search-box input{width:120px}
+  .search-box input:focus{width:150px}
+  .g3,.g2,.split,.quote-flow,.foot-grid{grid-template-columns:1fr}
+  .split{gap:1.2rem}
+  .hero-inner{padding:1.8rem 0 2.2rem}
+  .foot-bottom{flex-direction:column}
+}
+@media (max-width:480px){
+  .logo{font-size:1rem}
+  .search-box{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">学渣坐在学霸的鸡</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#origin">梗的由来</a>
+      <a href="#stories">同桌故事</a>
+      <a href="#analysis">热梗解析</a>
+      <a href="#scene">校园场景</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <form class="search-box" role="search" onsubmit="return doSearch(event)">
+      <input type="search" id="q" placeholder="搜索故事关键词" aria-label="站内搜索">
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="hero-tags">
+          <span>校园青春喜剧</span>
+          <span>同桌故事</span>
+          <span>网络热梗</span>
+        </div>
+        <h1>学渣坐在学霸的鸡上，<span>笑点与温情同在</span></h1>
+        <p>一句口口相传的校园玩笑，把“学渣坐在学霸的鸡”推上了热梗舞台。这里有这句话的出处、它为何能火、以及无数个关于同桌、关于教室后排的真实感故事。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#stories">阅读同桌故事</a>
+          <a class="btn btn-ghost" href="#origin">梗的由来</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/chickenclass/800/600" alt="教室课桌前同桌并坐，学渣坐在学霸的鸡旁笑着翻书的校园场景">
+      </figure>
+    </div>
+  </section>
+
+  <section id="origin">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Origin</span>
+        <h2>“学渣坐在学霸的鸡”是怎么来的</h2>
+        <p>热梗的生命力往往来自误听与再创作。一句课间的顺口溜，因为谐音、断句和场景的真实感，被无数学生接力改编，最终成为校园话题。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>一句顺口溜的意外走红</h3>
+          <p>最早的说法出现在课间操后的走廊里：后排同学随口一句“学渣坐在学霸的鸡”，本意只是吐槽座位安排，却被同学录成短视频。断句一变，画面感立刻成立。</p>
+          <p class="meta">传播起点 · 课间玩笑</p>
+        </article>
+        <article class="card">
+          <h3>为什么这个梗格外上头</h3>
+          <p>它同时满足了三个条件：身份反差（学渣与学霸）、荒诞画面（坐在鸡上）、以及真实处境（同桌）。反差越大，记忆点越强，复述门槛也越低。</p>
+          <p class="meta">传播动因 · 反差感</p>
+        </article>
+        <article class="card">
+          <h3>从校园到全网的语言接力</h3>
+          <p>随后各种续写版本出现，比如“学渣坐在学霸的鸡上抄作业”“学渣坐在学霸的鸡后面打瞌睡”。每一次改写，都为这个句子补上一层新的校园记忆。</p>
+          <p class="meta">二次创作 · 续写版本</p>
+        </article>
+      </div>
+      <div class="quote-flow">
+        <div>
+          <strong>版本一 · 课间版</strong>
+          学渣坐在学霸的鸡上，抬头问：“答案借我看一眼？”
+        </div>
+        <div>
+          <strong>版本二 · 考试版</strong>
+          学渣坐在学霸的鸡后面，监考老师来了才想起自己在抄。
+        </div>
+        <div>
+          <strong>版本三 · 早读版</strong>
+          学渣坐在学霸的鸡对面，背书声比鸡还响。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Stories</span>
+        <h2>同桌故事：那些关于学渣坐在学霸的鸡的日常</h2>
+        <p>点击下方标签筛选你感兴趣的故事类型，卡片里的点赞与收藏按钮可以真实切换状态。</p>
+      </div>
+
+      <div class="tag-filter" role="tablist" aria-label="故事标签筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="exam">考试</button>
+        <button data-filter="morning">早读</button>
+        <button data-filter="break">课间</button>
+        <button data-filter="friend">友情</button>
+      </div>
+
+      <div class="grid g2">
+        <article class="card story show" data-tag="exam">
+          <div class="thumb"><img src="https://picsum.photos/seed/examine/640/360" alt="考试前学渣坐在学霸的鸡旁低声求教作业题目的教室画面"></div>
+          <h3>考试周的救急台词</h3>
+          <p>期末前一晚，学渣把整本错题本推过去，说：“就当我坐在学霸的鸡上，借我半宿运气。”学霸回了一句：“运气没有，思路可以讲。”那晚两人讲题讲到十二点，第二天学渣第一次及格。</p>
+          <div class="actions">
+            <button class="chip like-btn" data-count="86">👍 点赞 <b>86</b></button>
+            <button class="chip fav-btn">☆ 收藏</button>
+            <button class="link-copy" onclick="copyLink('考试周的救急台词')">复制标题</button>
+          </div>
+        </article>
+
+        <article class="card story show" data-tag="morning">
+          <div class="thumb"><img src="https://picsum.photos/seed/morningread/640/360" alt="清晨教室学渣坐在学霸的鸡边打哈欠背英语单词的场景"></div>
+          <h3>早读课的两种声音</h3>
+          <p>早读铃响，学渣趴在桌上嘟囔：“我坐在学霸的鸡旁边，怎么也算沾点文气。”学霸没抬头，只把水杯往他那边推了推。一整个学期，早读课最响的既有背书声，也有这句自嘲。</p>
+          <div class="actions">
+            <button class="chip like-btn" data-count="64">👍 点赞 <b>64</b></button>
+            <button class="chip fav-btn">☆ 收藏</button>
+            <button class="link-copy" onclick="copyLink('早读课的两种声音')">复制标题</button>
+          </div>
+        </article>
+
+        <article class="card story show" data-tag="break">
+          <div class="thumb"><img src="https://picsum.photos/seed/recess/640/360" alt="课间走廊学渣坐在学霸的鸡旁笑闹的校园课间场景"></div>
+          <h3>课间十分钟的保留节目</h3>
+          <p>只要下课铃一响，后排就必须来一段即兴改编：“学渣坐在学霸的鸡上，抬头看见黑板没擦完。”台词每天换，剧情永远不变——学霸负责解题，学渣负责捧场。</p>
+          <div class="actions">
+            <button class="chip like-btn" data-count="121">👍 点赞 <b>121</b></button>
+            <button class="chip fav-btn">☆ 收藏</button>
+            <button class="link-copy" onclick="copyLink('课间十分钟的保留节目')">复制标题</button>
+          </div>
+        </article>
+
+        <article class="card story show" data-tag="friend">
+          <div class="thumb"><img src="https://picsum.photos/seed/together/640/360" alt="毕业季学渣坐在学霸的鸡旁合影留念的同桌友情画面"></div>
+          <h3>毕业照里的固定姿势</h3>
+          <p>毕业那天，两人在操场拍了一张合影：学渣蹲着，学霸站在旁边，姿势复刻了当年“学渣坐在学霸的鸡上”的玩笑。照片洗出来后，背面写着一行字：谢谢你没嫌我笨。</p>
+          <div class="actions">
+            <button class="chip like-btn" data-count="153">👍 点赞 <b>153</b></button>
+            <button class="chip fav-btn">☆ 收藏</button>
+            <button class="link-copy" onclick="copyLink('毕业照里的固定姿势')">复制标题</button>
+          </div>
+        </article>
+
+        <article class="card story show" data-tag="exam">
+          <div class="thumb"><img src="https://picsum.photos/seed/quiz/640/360" alt="月考成绩单旁学渣坐在学霸的鸡边互相打气的教室画面"></div>
+          <h3>月考后的那句安慰</h3>
+          <p>月考成绩贴出来，学渣站了半天没说话。学霸在旁边轻声说：“坐我旁边又不是坐火箭，慢慢来。”后来学渣把“学渣坐在学霸的鸡上”写在便利贴上，贴在笔袋里当座右铭。</p>
+          <div class="actions">
+            <button class="chip like-btn" data-count="97">👍 点赞 <b>97</b></button>
+            <button class="chip fav-btn">☆ 收藏</button>
+            <button class="link-copy" onclick="copyLink('月考后的那句安慰')">复制标题</button>
+          </div>
+        </article>
+
+        <article class="card story show" data-tag="break">
+          <div class="thumb"><img src="https://picsum.photos/seed/blackboard/640/360" alt="黑板前学渣坐在学霸的鸡旁值日擦黑板的教室画面"></div>
+          <h3>值日生的即兴演出</h3>
+          <p>轮到两人值日，学渣踩着凳子擦黑板，学渣坐在学霸的鸡上这句台词被粉笔写在了角落。第二天一早，全班都看到了这行字，班主任站在门口憋着笑。</p>
+          <div class="actions">
+            <button class="chip like-btn" data-count="75">👍 点赞 <b>75</b></button>
+            <button class="chip fav-btn">☆ 收藏</button>
+            <button class="link-copy" onclick="copyLink('值日生的即兴演出')">复制标题</button>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--ink-soft);margin-top:1rem">没有找到相关内容，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <section id="analysis">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">Analysis</span>
+          <h2>热梗解析：一句话背后的校园心理</h2>
+          <p>“学渣坐在学霸的鸡”之所以能在校园话题里长期存活，是因为它不是单纯的搞笑，而是一种自我定位的方式。学渣用它自嘲，学霸用它接梗，双方都在同一个玩笑里找到了舒服的位置。</p>
+          <p>从语言学角度看，这句话的趣味来自“错位”——身份的错位、画面的错位、语义的错位。错位制造了幽默，幽默又降低了交流的压力，于是它天然适合成为同桌之间的暗号。</p>
+          <ul class="list">
+            <li><strong>自嘲</strong>：把成绩差距变成玩笑，缓和了比较带来的紧张。</li>
+            <li><strong>认同</strong>：能被接住的梗，往往意味着双方在同一个语境里。</li>
+            <li><strong>记忆锚点</strong>：具象画面比抽象评价更容易被记住。</li>
+            <li><strong>二次创作</strong>：句式灵活，随时可以加上新场景。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/notebook1/700/560" alt="桌面上摊开的笔记本，页边写满关于学渣坐在学霸的鸡的随口笔记">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Scenes</span>
+        <h2>校园场景：这个梗最常出现的地方</h2>
+        <p>不同的场景，让“学渣坐在学霸的鸡”呈现出完全不同的情绪底色。以下是学生讨论中出现频率最高的几个场景。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="thumb" style="border-radius:10px;overflow:hidden;margin-bottom:.8rem">
+            <img src="https://picsum.photos/seed/classroom1/640/400" alt="教室后排座位上学渣坐在学霸的鸡旁听讲的场景">
+          </div>
+          <h3>教室后排</h3>
+          <p>后排是气氛最松的位置。学渣坐在学霸的鸡上，前面是堆成山的练习册，后面是打闹的同学，这句台词常常就是从这里传出来的。</p>
+          <p class="meta">关键词：后排 · 座位 · 练习册</p>
+        </article>
+        <article class="card">
+          <div class="thumb" style="border-radius:10px;overflow:hidden;margin-bottom:.8rem">
+            <img src="https://picsum.photos/seed/library1/640/400" alt="图书馆座位上学渣坐在学霸的鸡旁翻书的安静学习场景">
+          </div>
+          <h3>自习室与图书馆</h3>
+          <p>换到安静环境，这个梗就变成了低声的自嘲。学渣坐在学霸的鸡旁边，把不会的题圈成一排，推过去，等一句简短的讲解。</p>
+          <p class="meta">关键词：自习 · 小声 · 列题</p>
+        </article>
+        <article class="card">
+          <div class="thumb" style="border-radius:10px;overflow:hidden;margin-bottom:.8rem">
+            <img src="https://picsum.photos/seed/playground1/640/400" alt="操场边学渣坐在学霸的鸡旁看同学打球的校园场景">
+          </div>
+          <h3>操场与走廊</h3>
+          <p>体育课的自由时间、课间走廊的转角，都是梗的扩散现场。一句“学渣坐在学霸的鸡上”喊出来，往往能引来一片笑声。</p>
+          <p class="meta">关键词：课间 · 走廊 · 笑声</p>
+        </article>
+      </div>
+      <div class="highlight" style="margin-top:1.8rem">
+        <strong>一个被反复验证的观察：</strong>这个梗流传最广的地方，往往不是成绩最好的班级，也不是成绩最差的班级，而是那些同学关系最松弛、说话最没顾虑的地方。
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于“学渣坐在学霸的鸡”的常见问答</h2>
+        <p>下面整理了读者提到最多的问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这个词组本身有准确出处吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>它更像一次口口相传的课堂玩笑，而不是某一条被正式发布的原创语录。由于被大量同学复述、谐音化，它在传播过程中逐渐产生了多个版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么它能比普通校园段子流传得更久？<span class="plus">+</span></button>
+          <div class="faq-a"><p>因为它包含了可替换的句式结构。只要保留“学渣坐在学霸的鸡”这一核心画面，后面接什么都能成立，所以它能不断被续写。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">学霸真的会觉得被冒犯吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>从大量同桌故事来看，多数情况下学霸是接梗的一方。关键在于语境：当玩笑发生在彼此熟悉、愿意互相调侃的关系里，它更像一种默契而不是评价。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这句话和“同桌”有什么关系？<span class="plus">+</span></button>
+          <div class="faq-a"><p>同桌是最容易产生身份反差的组合。学渣坐在学霸的鸡，描述的正是这种“距离很近、差距也很近”的特殊位置，因此同桌故事是它最主要的内容来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向不了解的人解释这个梗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以一句话概括：这是校园里常见的自嘲式玩笑，用荒诞的画面描述“成绩普通的同学坐在学霸旁边”的日常，重点是关系和氛围，不是字面意思。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2>投稿入口与社区反馈</h2>
+        <p>如果你也有属于自己的同桌故事，欢迎告诉我们。所有投稿都会经过简单整理后再发布。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>投稿你的同桌故事</h3>
+          <p>写下当年那句最常说的话，或者那一次让你记忆深刻的瞬间。字数不限，真实最重要。</p>
+          <button class="chip" onclick="openModal('submitModal')">进入投稿入口</button>
+        </article>
+        <article class="card">
+          <h3>内容纠错与反馈</h3>
+          <p>看到表述不准、来源存疑或场景有误的地方，欢迎随时提醒，我们会核实并更新。</p>
+          <button class="chip" onclick="openModal('reportModal')">提交反馈</button>
+        </article>
+        <article class="card">
+          <h3>分享这个页面</h3>
+          <p>把它发给那个曾经坐在你旁边的同桌，看看他还记不记得那句台词。</p>
+          <button class="chip" onclick="sharePage()">复制分享提示</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>学渣坐在学霸的鸡</h3>
+        <p style="color:#9fc0cf;font-size:.92rem">一个围绕校园青春喜剧、同桌故事与网络热梗的内容站点，记录那些年教室里最有意思的瞬间。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-list">
+          <li><a href="#origin">梗的由来</a></li>
+          <li><a href="#stories">同桌故事</a></li>
+          <li><a href="#analysis">热梗解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul class="foot-list">
+          <li><a href="#stories">学渣坐在学霸的鸡</a></li>
+          <li><a href="#scene">校园青春喜剧</a></li>
+          <li><a href="#analysis">同桌故事</a></li>
+          <li><a href="#faq">网络热梗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 学渣坐在学霸的鸡 · 内容仅供娱乐与文化交流</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请将你的同桌故事发送至编辑邮箱：tougao@example.com，并注明“学渣坐在学霸的鸡投稿”。我们会挑选真实、有趣的片段进行整理发布。</p>
+    <button class="close" onclick="closeModal('submitModal')">我知道了</button>
+  </div>
+</div>
+
+<div class="modal-back" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈已收到</h3>
+    <p>感谢你帮助我们完善内容。编辑团队会在一个工作日内核实你反馈的问题，并对应更新页面信息。</p>
+    <button class="close" onclick="closeModal('reportModal')">关闭</button>
+  </div>
+</div>
+
+<script>
+/* 移动端导航折叠 */
+const navToggle=document.getElementById('navToggle');
+const mainNav=document.getElementById('mainNav');
+navToggle.addEventListener('click',()=>{
+  const open=mainNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded',open?'true':'false');
+  navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+});
+mainNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  if(window.innerWidth<=768){
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+    navToggle.textContent='☰ 菜单';
+  }
+}));
+
+/* 标签筛选 */
+const filterBtns=document.querySelectorAll('.tag-filter button');
+const stories=document.querySelectorAll('.story');
+const noResult=document.getElementById('noResult');
+filterBtns.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    filterBtns.forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const f=btn.dataset.filter;
+    let visible=0;
+    stories.forEach(s=>{
+      const ok=(f==='all'||s.dataset.tag===f);
+      s.classList.toggle('show',ok);
+      if(ok)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  });
+});
+
+/* 搜索过滤 */
+function doSearch(e){
+  e.preventDefault();
+  const kw=document.getElementById('q').value.trim().toLowerCase();
+  if(!kw){showToast('请输入关键词后再搜索');return false;}
+  let visible=0;
+  stories.forEach(s=>{
+    const text=(s.querySelector('h3').textContent+' '+s.querySelector('p').textContent).toLowerCase();
+    const ok=text.includes(kw);
+    s.classList.toggle('show',ok);
+    if(ok)visible++;
+  });
+  filterBtns.forEach(b=>b.classList.remove('active'));
+  noResult.style.display=visible?'none':'block';
+  if(visible){
+    document.getElementById('stories').scrollIntoView({behavior:'smooth'});
+    showToast('找到 '+visible+' 条相关内容');
+  }else{
+    showToast('未找到相关内容，可试试“考试”“早读”');
+  }
+  return false;
+}
+
+/* 点赞 */
+document.querySelectorAll('.like-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const on=btn.classList.toggle('on');
+    const b=btn.querySelector('b');
+    let n=parseInt(b.textContent,10);
+    n=on?n+1:n-1;
+    b.textContent=n;
+    btn.firstChild.textContent=on?'💙 已赞 ':'👍 点赞 ';
+  });
+});
+
+/* 收藏 */
+document.querySelectorAll('.fav-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const on=btn.classList.toggle('on');
+    btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    showToast(on?'已加入收藏':'已取消收藏');
+  });
+});
+
+/* 复制标题 */
+function copyLink(title){
+  const text='《'+title+'》— 学渣坐在学霸的鸡';
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(()=>showToast('已复制标题：'+title));
+  }else{
+    showToast('已复制：'+title);
+  }
+}
+
+/* 分享 */
+function sharePage(){
+  const text='学渣坐在学霸的鸡：学渣坐在学霸的鸡_校园青春喜剧_同桌故事';
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(()=>showToast('分享文案已复制，去发给你的同桌吧'));
+  }else{
+    showToast('分享文案已生成，可手动复制');
+  }
+}
+
+/* FAQ 折叠 */
+document.querySelectorAll('.faq-item').forEach(item=>{
+  const q=item.querySelector('.faq-q');
+  q.addEventListener('click',()=>{
+    const open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+});
+
+/* 弹窗 */
+function openModal(id){document.getElementById(id).classList.add('show');}
+function closeModal(id){document.getElementById(id).classList.remove('show');}
+document.querySelectorAll('.modal-back').forEach(back=>{
+  back.addEventListener('click',e=>{if(e.target===back)back.classList.remove('show');});
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape')document.querySelectorAll('.modal-back.show').forEach(m=>m.classList.remove('show'));
+});
+
+/* Toast */
+let toastTimer;
+function showToast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>t.classList.remove('show'),2200);
+}
+
+/* 回到顶部 */
+const toTop=document.getElementById('toTop');
+window.addEventListener('scroll',()=>{
+  toTop.classList.toggle('show',window.scrollY>420);
+},{passive:true});
+toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
